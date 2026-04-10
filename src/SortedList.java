@@ -17,6 +17,25 @@ public class SortedList {
         return binarySearchInsertionIndex(item);
     }
 
+    public void clear() {
+        list.clear();
+    }
+
+    public String get(int index) {
+        return list.get(index);
+    }
+
+    public String toLines() {
+        StringBuilder sb = new StringBuilder();
+
+        for (String item : list) {
+            sb.append(item);
+            sb.append("\n");
+        }
+
+        return sb.toString();
+    }
+
     /**
      * @param item the item that to be inserted
      * @return the index to insert the item at
